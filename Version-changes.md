@@ -1,4 +1,4 @@
 # Versions
 
 ## v0.1
-__Initial version__ (documentation to be written)
+__Initial release version__ (documentation to be written)
