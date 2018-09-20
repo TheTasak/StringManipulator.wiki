@@ -1,10 +1,10 @@
 # How to use files
-String Manipulator lets you load files, change them and save afterwards.
+String Manipulator lets you load contents of files, change it and save afterwards.
 
 Here you can learn how to do so.
 
 # Loading a file
-First you will need to create a file outside a program and write some text in it.
+First you will need to create a file outside of this program and write some text in it.
 
 **Next type this:**
 
@@ -36,7 +36,7 @@ There are multiple flags available in String Manipulator:
 
 * **-fout"file.txt"** - prints results of a command to file 'file.txt'(not yet available)
 
-* **-finout"file.txt"** - loads a file and uses its contents and then prints results to file 'file.txt'(not yet available)
+* **-finout"file.txt"** - loads a file, uses its contents and then prints results to file 'file.txt'(not yet available)
 
 # Saving to file
 If you want to save your string to file you currently have two options:
