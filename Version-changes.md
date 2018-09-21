@@ -1,4 +1,19 @@
 # Versions
 
 ## v0.1
-__Initial release version__ (documentation to be written)
+#### __Initial release version__
+
+
+### Version changes since pre v0.1
+* **New Commands**
+  - **range**
+  - **root**
+  - **random**
+  - **add_char**
+  - **count**
+* **Better detection of commands**
+* **Improved code**
+  - **to_upper**
+  - **to_lower**
+  - **listPrime**
+* **Bugfixes**
