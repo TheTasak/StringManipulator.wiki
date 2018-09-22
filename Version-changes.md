@@ -17,3 +17,9 @@
   - **to_lower**
   - **listPrime**
 * **Bugfixes**
+### Version changes since pre v0.03
+* **New Commands**
+   - **hex_to_dec**
+   - **hex_to_bin**
+   - **len**
+* **Project restructuralization**
