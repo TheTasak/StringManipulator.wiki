@@ -22,4 +22,4 @@
    - **hex_to_dec**
    - **hex_to_bin**
    - **len**
-* **Project restructuralization**
+* **Project refactoralization**
