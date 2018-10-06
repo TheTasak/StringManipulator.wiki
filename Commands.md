@@ -7,6 +7,8 @@
 
 * **clearacc** - clears accumulator
 
+* **clearlast** - clears last result
+
 * **showlast** - shows result of the latest command 
 
 * **showacc** - show accumulator
@@ -41,6 +43,8 @@
 * **len(string)** - returns length of a string
 
    Example: **len(bcad)** -> 4 
+* **range(min, max, n)** - returns every nth number in range min, max
+   Example: **range(0,10,2)** -> 0,2,4,6,8,10
 ## Number systems
 * **to_bin(int)** - changes decimal number to binary
 
@@ -61,19 +65,9 @@
 
    Example: **hex_to_bin(16)** -> 10110 
 ## Calculations
-* **add(int,int)** - adds numbers
+* **operation(int,int,char)** - operates on two numbers with char(+,-,*,/)
 
-   Example: **add(10,5)** -> 15
-* **add(int)** - adds number to the accumulator
-* **sub(int,int)** - subtracts numbers
+   Example: **operation(16,2,*)** -> 32
+* **accoperation(int)** - operates on accumulator and given number with char(+,-,*,/)
 
-   Example: **sub(10,5)** -> 5
-* **sub(int)** - subtracts number from the accumulator
-* **div(int,int)** - divides the first number through second
-
-   Example: **div(10,5)** -> 2
-* **div(int)** - divides the accumulator through the first number
-* **multi(int,int)** - multiplies the first number through second
-
-   Example: **multi(10,5)** -> 50
-* **multi(int)** - multiplies the accumulator through the first number
+   Example: acc = 10 **accoperation(16,+)** -> 26 
