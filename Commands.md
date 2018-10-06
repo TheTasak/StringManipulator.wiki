@@ -44,6 +44,7 @@
 
    Example: **len(bcad)** -> 4 
 * **range(min, max, n)** - returns every nth number in range min, max
+
    Example: **range(0,10,2)** -> 0,2,4,6,8,10
 ## Number systems
 * **to_bin(int)** - changes decimal number to binary
