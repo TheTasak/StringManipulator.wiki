@@ -27,16 +27,14 @@ Let's analyze this command:
 
 You can learn more about them below.
 
-### Don't forget to erase any spaces in your commands!
-
 # Flags
 There are multiple flags available in String Manipulator:
 
 * **-fin** - loads a file and uses its contents
 
-* **-fout"file.txt"** - prints results of a command to file 'file.txt'(not yet available)
+* **-fout?file.txt?** - prints results of a command to file 'file.txt'
 
-* **-finout"file.txt"** - loads a file, uses its contents and then prints results to file 'file.txt'(not yet available)
+* **-finout?file.txt?** - loads a file, uses its contents and then prints results to file 'file.txt'
 
 # Saving to file
 If you want to save your string to file you currently have two options:
