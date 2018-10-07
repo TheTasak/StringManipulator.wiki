@@ -39,5 +39,5 @@ There are multiple flags available in String Manipulator:
 # Saving to file
 If you want to save your string to file you currently have two options:
 
-* **'-fout"file.txt"' or '-finout"file.txt"'** - immediately after running the command saves to file 'file.txt'
+* **'-fout?file.txt?' or '-finout?file.txt?'** - immediately after running the command saves to file 'file.txt'
 * **using 'savefile(file.txt,!)'** - saves last result to file 'file.txt' 
