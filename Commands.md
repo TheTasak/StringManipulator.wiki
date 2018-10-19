@@ -22,7 +22,7 @@
    Example: **savefile(text.txt,123)** - saves string '123' to file 'text.txt' 
 
 ## Manipulation
-* **multiplychar(string,int)** - multiplies string given amount of times
+* **multichar(string,int)** - multiplies string given amount of times
 
    Example: **multiplychar(hello,3)** -> hellohellohello
 * **reverse(string)** - reverses string
