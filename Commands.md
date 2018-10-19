@@ -47,24 +47,12 @@
 
    Example: **range(0,10,2)** -> 0,2,4,6,8,10
 ## Number systems
-* **to_bin(int)** - changes decimal number to binary
+* **to_base(int,currentbase,desiredbase)** - changes number from one base to another
 
-   Example: **to_bin(341)** -> 101000100
-* **to_hex(int)** - changes decimal number to hexadecimal
+   Example: to_base(10,10,2) -> 1010
 
-   Example: **to_hex(42)** -> 66
-* **bin_to_hex(int)** - changes binary number to hexadecimal
+Note: currently available bases from 2 to 10
 
-   Example: **bin_to_hex(11011)** -> 39
-* **bin_to_dec(int)** - changes binary number to decimal
-
-   Example: **bin_to_dec(1110110)** -> 118
-* **hex_to_dec(int)** - changes hexadecimal number to decimal
-
-   Example: **hex_to_dec(16)** -> 22
-* **hex_to_bin(int)** - changes hexadecimal number to binary
-
-   Example: **hex_to_bin(16)** -> 10110 
 ## Calculations
 * **operation(int,int,char)** - operates on two numbers with char(+,-,*,/)
 
