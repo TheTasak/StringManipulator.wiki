@@ -1,6 +1,7 @@
 # Versions
 ## v0.2
 #### Fixes and code rework
+#### Link to .exe [Google Drive](https://drive.google.com/file/d/1BsIWLOl9WJM4Ka5SaZXAlR4HLW2I9W3P/view?usp=sharing)
 ### Changes since v0.1
 * **New Commands**
   - **factorial**
