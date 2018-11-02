@@ -14,7 +14,7 @@
 * **New flags**
   - **-fout**
   - **-finout**
-* **issue n.2 fix**
+* **issue #2 fix**
 * **Rework of old commands**
   - **accoperation**
   - **operation**
