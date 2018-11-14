@@ -47,11 +47,10 @@
 
    Example: **range(0,10,2)** -> 0,2,4,6,8,10
 ## Number systems
-* **to_base(int,currentbase,desiredbase)** - changes number from one base to another
+* **to_base(int,currentbase,desiredbase)** - changes number from one base to another(bases from 2 to 16)
 
    Example: to_base(10,10,2) -> 1010
 
-Note: currently available bases from 2 to 10
 
 ## Calculations
 * **operation(int,int,char)** - operates on two numbers with char(+,-,*,/)
