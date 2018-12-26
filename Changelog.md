@@ -1,4 +1,24 @@
 # Versions
+## v0.3
+#### Basic programs
+#### Link to[.exe] blank
+### Changes since v0.2
+* **New Commands**
+  - **setcon**
+  - **showcon**
+  - **clearcon**
+  - **run**
+  - **rotate**
+  - **split**
+  - **to_ascii**
+  - **to_text**
+  - **wordcount**
+* **issue #1 #3 #4 #5 #6 fix**
+* **Input improvement - enables presence of other parenthesis in commands**
+* **to_base improvement - bases 2-16**
+* **container - $ - enables storing of values**
+* **Other fixes**
+
 ## v0.2
 #### Fixes and code rework
 #### Link to [.exe](https://drive.google.com/file/d/1BsIWLOl9WJM4Ka5SaZXAlR4HLW2I9W3P/view?usp=sharing)
