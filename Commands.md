@@ -62,8 +62,8 @@
    Example: **split(hello world,o)** -> hell/no w/norld
 * **rotate(string,string)** - rotates string left(l) or right(r)
 
-   Example: **rotate(hello,l) -> elloh
-* **add_char(string,string,int) - adds second string to first string every nth char
+   Example: **rotate(hello,l)** -> elloh
+* **add_char(string,string,int)** - adds second string to first string every nth char
 
 ## Math
 * **to_base(int,currentbase,desiredbase)** - changes number from one base to another(bases from 2 to 16)
